@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "app.vercel.jahitan_ibu.twa",
+    "sha256_cert_fingerprints": ["30:03:C9:96:6B:8E:0D:F5:0B:64:5B:74:72:9A:13:AC:CA:1A:79:AC:ED:F1:3E:29:BB:F7:86:97:95:07:18:5A"]
+  }
+}]
