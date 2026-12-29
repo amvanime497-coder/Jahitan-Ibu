@@ -1877,4 +1877,18 @@ function layarAwal(){paused=true;const ada=ambilSlot();
 let langsung=false;try{langsung=sessionStorage.getItem('langsung')==='1';sessionStorage.removeItem('langsung')}catch{}
 langsung?sambut():layarAwal();
 try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch{}
-</script></html>
+</script>
+<script>
+// tombol unduh APK (hanya di browser) dan pemberitahuan versi baru
+(()=>{const VERSI='1';
+const diApp=document.referrer.startsWith('android-app://')||matchMedia('(display-mode: fullscreen),(display-mode: standalone)').matches||sessionStorage.getItem('diApp');
+if(diApp)try{sessionStorage.setItem('diApp','1')}catch{}
+const gaya='position:fixed;right:10px;z-index:99;padding:8px 14px;border:0;border-radius:20px;background:#ffc83d;color:#2a170c;font:bold 13px system-ui;text-decoration:none;';
+if(!diApp){const a=document.createElement('a');a.href='jahitan-ibu.apk';a.download='jahitan-ibu.apk';a.textContent='⬇️ Unduh aplikasi Android';a.style.cssText=gaya+'bottom:10px';document.body.append(a);
+  // tombol hanya tampil sebentar di awal supaya tidak menutupi tombol game
+  addEventListener('pointerdown',e=>{if(e.target!==a)setTimeout(()=>a.remove(),8000)},{once:true})}
+let ada=false;const cek=()=>ada||fetch('version.json',{cache:'no-store'}).then(r=>r.json()).then(v=>{if(ada||v.versi===VERSI)return;ada=true;
+  const b=document.createElement('button');b.textContent='🔄 Perbarui game';b.style.cssText=gaya+'top:10px';b.onclick=()=>location.reload();document.body.append(b)}).catch(()=>{});
+cek();addEventListener('visibilitychange',()=>document.hidden||cek())})();
+</script>
+</html>
