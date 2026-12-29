@@ -1,0 +1,22 @@
+ISIAN PLAY CONSOLE - JAHITAN IBU
+
+Sebelum upload: ganti [NAMA PENGEMBANG] dan [EMAIL ANDA] di privacy.html.
+URL kebijakan privasi: https://penjahit-simulator.vercel.app/privacy.html
+
+DATA SAFETY
+- Mengumpulkan/membagikan data pengguna: Tidak
+- Iklan: Tidak ada
+- Akses aplikasi: semua fitur tanpa login
+
+RATING KONTEN (kategori: Game)
+- Kekerasan/darah/horor, konten seksual, kata kasar: Tidak
+- Narkoba/alkohol/rokok, judi: Tidak
+- Obrolan antar pemain, berbagi lokasi, pembelian uang asli: Tidak
+- Ada cerita anak sakit, utang, penagih, dan kebakaran: jawab apa adanya jika ditanya.
+
+TARGET USIA: 13-15, 16-17, 18+
+
+LAINNYA
+- File .aab dibuat di PWABuilder (tidak ada di ZIP ini). Simpan signing key.
+- assetlinks.json dari PWABuilder ditaruh di .well-known/assetlinks.json
+- Akun pribadi baru (setelah 13 Nov 2023): uji tertutup 12 penguji, 14 hari.
